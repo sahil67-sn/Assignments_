@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>I Frame</title>
+    <link rel="stylesheet" href="back.css">
     <style>
         *{
             margin: 0;
@@ -49,6 +50,9 @@
             font-size: clamp(.4rem,2vw,1rem);
         }
         .back{
+            top: 1%;
+        }
+        /* .back{
             height: 40px;
             width: 90px;
             position: absolute;
@@ -56,7 +60,6 @@
             left: 2%;
             text-decoration: none;
             color: inherit;
-            /* background: navy; */
             border: 1px solid navy;
             border-radius: 99px;
             display: flex;align-items: center;justify-content: center;
@@ -67,7 +70,7 @@
             background: rgba(0, 0, 255, 0.279);
             border: none;
             color: white;
-        }
+        } */
         @media (max-width:600px) {
             .con{
                 flex-direction: column;
@@ -86,14 +89,14 @@
             .right{
                 width: 100%;
             }
-            .back{
+            /* .back{
                 top: .6%;
-            }
+            } */
         }
     </style>
 </head>
 <body>
-    <a href="" class="back">&larr; Back</a>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
     <h1>I-Frame</h1>
     <div class="con">
         <div class="left">
