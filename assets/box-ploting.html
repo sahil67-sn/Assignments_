@@ -79,6 +79,26 @@
             /* left: 50%; */
             /* transform: translate(-50%, 50%); */
         }
+        .back{
+            height: 40px;
+            width: 90px;
+            position: absolute;
+            top: 2%;
+            left: 1%;
+            text-decoration: none;
+            color: inherit;
+            /* background: navy; */
+            border: 1px solid navy;
+            border-radius: 99px;
+            display: flex;align-items: center;justify-content: center;
+            font-weight: 600;
+            font-style: italic;
+        }
+        .back:hover{
+            background: rgba(0, 0, 255, 0.279);
+            border: none;
+            color: white;
+        }
         @media (max-width:860px){
             .b1{
                 padding: 50px 30px 50px 60px;
@@ -104,6 +124,9 @@
             .p{
                 left: 30%;
             }
+            .back{
+                top: 92%;
+            }
 
             /* .m{
                 right: 45%;
@@ -116,6 +139,7 @@
     </style>
 </head>
 <body>
+    <a href="" class="back">&larr; Back</a>
     <h1>Box-Ploting</h1>
     <div class="con">
         <div class="box"><div class="m">Margin</div>
