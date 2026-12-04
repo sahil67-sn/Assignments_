@@ -2,7 +2,7 @@
 
 🔗 **Live Website:** [View Assignments](https://sahil67-sn.github.io/Assignments_/)
 
-This website showcases **11 HTML and CSS assignments** completed as part of the **BCA 1st Year — Web Programming** coursework. It brings the assignments together on one page, where each assignment has a short description and a link to view it.
+This website showcases **All HTML and CSS assignments** completed as part of the **BCA 1st Year — Web Programming** coursework. It brings the assignments together on one page, where each assignment has a short description and a link to view it.
 
 ## Assignments
 
