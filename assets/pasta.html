@@ -1,0 +1,171 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="back.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;box-sizing: border-box;
+        }
+        body{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .con{
+            height: 100vh;
+            background: white;
+            display: flex;align-items: center;justify-content: center;
+        }
+        .box
+        {
+            height: 95%;
+            min-width: 350px;
+            /* width: 300px; */
+            /* border: 1px solid black; */
+            box-shadow: 0 1px 15px rgba(0,0,0,.25);
+            border-radius: 30px;
+            overflow: hidden auto;
+            position: relative;
+        }
+        .min{
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            color: white;
+            background: orangered;
+            padding: 5px;
+            font-weight: 500;
+            font-style: italic;
+            font-size: small;
+            border-radius: 10px;
+        }
+        .t{
+            height: 30%;
+
+        }
+        img{
+            height: 100%;
+            width: 100%;
+        }
+        .menu{
+            padding: 20px 30px 0 30px; 
+            /* border: 1px solid black; */
+            /* display: flex;align-items: center;justify-content: center;flex-direction: column; */
+            line-height: 1.7;
+            /* border-bottom:2px dashed black; */
+        }
+        .tick{
+            padding: 0 30px 0 30px;
+            line-height: 3;
+            /* font-size: 20px; */
+        }
+        #c1:checked ~ .cut1,
+        #c2:checked ~ .cut2,
+        #c3:checked ~ .cut3,
+        #c4:checked ~ .cut4{
+            text-decoration: line-through;
+            color: #b2bec3;
+        }
+        
+        label,input{
+            cursor: pointer;
+        }
+        .step{
+            padding: 10px 30px 0 25px;
+            line-height: 1.5;
+        }
+        h4{
+            color: orangered;
+            text-transform: uppercase;
+        }
+        li{
+            margin-top: 5px;
+            line-height: 2.5;
+            list-style-type: none;
+            display: flex;
+            gap: 10px;
+            counter-reset: 0;
+            counter-increment: step;
+        }
+        .num{
+            background: orangered;
+            display: flex;
+            height: 28px;
+            width: 28px;
+            display: flex;align-items: center;justify-content: center;
+            /* padding: 0px 10px 0 10px; */
+            border-radius: 99px;
+            margin-top: 5px;
+            color: white;
+            font-weight: 700;
+        }
+        input{
+            border-right: orange;
+        }
+        /* body:has(#c1:checked ~ input){
+            background: orangered;
+        } */
+         input[type="checkbox"]{
+            accent-color: orangered;
+         }
+        li::before{
+            content: counter(step);
+            background: orangered;
+            height: 25px;width: 25px;
+            /* text-align: center; */
+            display: flex;align-items: center;justify-content: center;
+            color: white;
+            margin-top: 10px;
+            border-radius: 99px;
+        }
+        input[type="button"]{
+            /* background: orange; */
+            border: none;
+            accent-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
+    <div class="con">
+        <div class="box">
+            <div class="t"><img src="img/pasta.png" alt="">
+            <div class="min">25 MIN</div>
+        </div>
+            <div class="menu">
+            <h2>Vegetable Pasta</h2>
+            <p>Serves 2 · Easy</p>
+            <h4>Ingredients</h4>
+            </div>
+            <div class="tick">
+                <input type="checkbox" name="" id="c1">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="cut1"><label for="c1">200 g pasta</label></span>
+                <br>
+                <input type="checkbox" name="" id="c2">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="cut2"><label for="c2">1 cup chhoped Vegetables</label></span>
+                <br>
+                <input type="checkbox" name="" id="c3">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="cut3"><label for="c3">2 tbsp Olive oil</label></span>
+                <br>
+                <input type="checkbox" name="" id="c4">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="cut4"><label for="c4">Salt & pepper</label></span>
+                <br>
+            </div>
+            <div class="step">
+                <h4>STEPS</h4>
+                <ol>
+                    <li>Boil pasta salted water untill Tender</li>
+                    <li>Saute Vegetables in Olive oil for 5 Minutes</li>
+                    <li>Toss everything together and season to taste</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
