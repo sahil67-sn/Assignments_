@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pasta Recipe</title>
     <link rel="stylesheet" href="back.css">
     <style>
         *{
@@ -28,6 +28,8 @@
             border-radius: 30px;
             overflow: hidden auto;
             position: relative;
+            scrollbar-width: none;
+            margin: 20px;
         }
         .min{
             position: absolute;
@@ -42,7 +44,7 @@
             border-radius: 10px;
         }
         .t{
-            height: 30%;
+            height: 25%;
 
         }
         img{
@@ -50,7 +52,7 @@
             width: 100%;
         }
         .menu{
-            padding: 20px 30px 0 30px; 
+            padding: 10px 30px 0 30px; 
             /* border: 1px solid black; */
             /* display: flex;align-items: center;justify-content: center;flex-direction: column; */
             line-height: 1.7;
@@ -74,7 +76,7 @@
         }
         .step{
             padding: 10px 30px 0 25px;
-            line-height: 1.5;
+            /* line-height: 1.1; */
         }
         h4{
             color: orangered;
@@ -125,6 +127,12 @@
             border: none;
             accent-color: orange;
         }
+        .line{
+            height: 1px;
+            /* display: none; */
+            border-bottom: 1px dashed rgba(128, 128, 128, 0.701);
+            margin: 3px 0 3px 0;
+        }
     </style>
 </head>
 <body>
@@ -142,20 +150,24 @@
             <div class="tick">
                 <input type="checkbox" name="" id="c1">
                 &nbsp;&nbsp;&nbsp;&nbsp;
-                <span class="cut1"><label for="c1">200 g pasta</label></span>
+                <span class="c cut1"><label for="c1">200 g pasta</label></span>
                 <br>
+                <div class="line"></div>
                 <input type="checkbox" name="" id="c2">
                 &nbsp;&nbsp;&nbsp;&nbsp;
-                <span class="cut2"><label for="c2">1 cup chhoped Vegetables</label></span>
+                <span class="c cut2"><label for="c2">1 cup chhoped Vegetables</label></span>
                 <br>
+                <div class="line"></div>
                 <input type="checkbox" name="" id="c3">
                 &nbsp;&nbsp;&nbsp;&nbsp;
-                <span class="cut3"><label for="c3">2 tbsp Olive oil</label></span>
+                <span class="c cut3"><label for="c3">2 tbsp Olive oil</label></span>
                 <br>
+                <div class="line"></div>
                 <input type="checkbox" name="" id="c4">
                 &nbsp;&nbsp;&nbsp;&nbsp;
-                <span class="cut4"><label for="c4">Salt & pepper</label></span>
+                <span class="c cut4"><label for="c4">Salt & pepper</label></span>
                 <br>
+                <div class="line"></div>
             </div>
             <div class="step">
                 <h4>STEPS</h4>
@@ -165,6 +177,7 @@
                     <li>Toss everything together and season to taste</li>
                 </ol>
             </div>
+            <div class="line" style="margin: 20px 0 0 0;"></div>
         </div>
     </div>
 </body>
