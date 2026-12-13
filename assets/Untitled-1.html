@@ -9,21 +9,19 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            color: white;
+            color: rgba(255, 255, 255, 0.768);
             font-family: Arial, Helvetica, sans-serif;
         }
-
         body {
             height: 100vh;
             background: linear-gradient(-50deg, #ee7752, #e73c7e, #23a6d5, #23a6d5, #23d5ab);    
             background-size: 500% 500%;
-            animation: move 8s linear infinite;
+            animation: move 12s linear infinite;
             display: flex;align-items: center;justify-content: center;
             overflow: hidden;
         }
-        body::before{
+        /* body::before{
             content: "";
-            /* height: 200px; */
             width: 350px;
             aspect-ratio: 1/1;      
             background: rgba(255, 255, 255, 0.156);
@@ -31,11 +29,8 @@
             top: -70px;
             left: -100px;
             border-radius: 50%;
-        }
-        ::before:hover{
-            scale: 1.5;
-        }
-        body::after{
+        } */
+        /* body::after{
             content: "";
             width: 300px;
             aspect-ratio: 1/1;      
@@ -44,13 +39,13 @@
             bottom: -50px;
             right: -70px;
             border-radius: 50%;
-        }
+        } */
         @keyframes move {
             0%{
                 background-position: 0% 50%;
             }
             50%{
-                background-position: 100% 50%;
+                background-position: 100% 100%;
             }
             100%{
                 background-position: 0% 50%;
@@ -61,7 +56,8 @@
             width: 50%;
             /* background: white; */
             display: flex;align-items: center;justify-content: center;flex-direction: column;
-            gap: 30px;
+            gap: 40px;
+            position: relative;
         }
         .cards{
             display: flex;
@@ -83,14 +79,15 @@
             box-shadow: 0 5px 25px rgba(0, 0, 0, 0.258);
         }
         span{
-            font-size: 25px;
+            font-size: 20px;
+            font-weight: 700;
         }
         strong{
             font-size: xx-large;
         }
         h1{
             font-size: 100px;
-            text-shadow: 0 5px 10px rgba(0, 0, 0, 0.562);
+            text-shadow: 0 5px 10px rgba(0, 0, 0, 0.362);
             /* box-shadow: 0 5px 10px rgba(0, 0, 0, 0.644); */
         }
         .loc{
@@ -99,19 +96,41 @@
         .l{
             font-size: large;
             padding: 10px 20px 7px 20px;
-            background: white;
+            background: rgba(255, 255, 255, 0.74);
             color: indigo;
             font-weight: 700;
             border-radius: 99px;
         }
         .l:hover{
             color: white;
-            background: rgba(76, 0, 130, 0.582);
+            background: rgba(76, 0, 130, 0.382);
+        }
+        .circle1{ 
+            width: 350px;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.100);
+            position: absolute;
+            top: -50px;
+            left: -120px;
+            z-index: -1;
+        }
+        .circle2{
+            width: 300px;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.100);
+            position: absolute; 
+            bottom: -50px;
+            right: -100px;
+            z-index: -1;
         }
     </style>
 </head>
 <body>
+    <div class="circle1"></div>
     <div class="block">
+        
         <span>ANNUAL EVENT</span>
         <h1>Tech Fest 2026</h1>
         <span>Coding, Design & Creativity</span>
@@ -126,5 +145,6 @@
             <div class="l p">Main Auditorium</div>
         </div>
     </div>
+    <div class="circle2"></div>
 </body>
 </html>
