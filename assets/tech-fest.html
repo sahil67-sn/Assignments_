@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gradient Animation</title>
+    <link rel="stylesheet" href="back.css">
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            color: rgba(255, 255, 255, 0.768);
             font-family: Arial, Helvetica, sans-serif;
         }
         body {
@@ -19,6 +19,7 @@
             animation: move 12s linear infinite;
             display: flex;align-items: center;justify-content: center;
             overflow: hidden;
+            color: rgba(255, 255, 255, 0.768);
         }
         /* body::before{
             content: "";
@@ -87,7 +88,9 @@
         }
         h1{
             font-size: 100px;
-            text-shadow: 0 5px 10px rgba(0, 0, 0, 0.362);
+            /* background: rgba(255, 255, 255, 0.397); */
+            text-shadow: 0 0px 10px rgba(255, 255, 0, 0.150);
+            /* backdrop-filter: blur(10px); */
             /* box-shadow: 0 5px 10px rgba(0, 0, 0, 0.644); */
         }
         .loc{
@@ -125,19 +128,22 @@
             right: -100px;
             z-index: -1;
         }
+        .back{
+            color: black;
+        }
     </style>
 </head>
 <body>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
     <div class="circle1"></div>
     <div class="block">
-        
         <span>ANNUAL EVENT</span>
         <h1>Tech Fest 2026</h1>
         <span>Coding, Design & Creativity</span>
         <div class="cards">
-        <div class="card"><strong>12</strong><p>DAYS</p></div>
-        <div class="card"><strong>08</strong><p>HOURS</p></div>
-        <div class="card"><strong>45</strong><p>MINUTES</p></div>
+            <div class="card"><strong>12</strong><p>DAYS</p></div>
+            <div class="card"><strong>08</strong><p>HOURS</p></div>
+            <div class="card"><strong>45</strong><p>MINUTES</p></div>
         </div>
         <div class="loc">
             <div class="l date">15 DEC 2026</div>
