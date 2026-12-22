@@ -1,6 +1,6 @@
 # Sahil Mohammad — HTML & CSS Assignments Showcase
 
-🔗 **Live Website:** [View Assignments](https://sahil67-sn.github.io/Assignments_/)
+🔗 **Live Website:** [View Assignments](https://sahil67-sn.github.io/HTML-Assignments/)
 
 This website showcases **All HTML and CSS assignments** completed as part of the **BCA 1st Year — Web Programming** coursework. It brings the assignments together on one page, where each assignment has a short description and a link to view it.
 
